@@ -39,6 +39,11 @@ class Array:
             raise IndexOutOfBoundError("Index out of range")
         return self.items[key]
 
+    def __iter__(self):
+        for item in self.items: 
+            yield item 
+
+
     def __contains__(self, item):
         return item in self.items
     
@@ -55,3 +60,8 @@ nums[1] = 2
 nums[2] = 3 
 nums[3] = 4 
 nums[4] = 5 
+# for num in nums: 
+#     print(num)
+print(min(nums))
+print(max(nums))
+print(sum(nums))
