@@ -1,0 +1,3 @@
+Properties of arrays: 
+1. They are homogenous 
+2. They have fixed length 
