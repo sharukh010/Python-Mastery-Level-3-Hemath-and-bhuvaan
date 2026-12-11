@@ -22,9 +22,20 @@ class Map:
                 raise KeyError(f"{key} is not there in map")
         else: 
             raise ValueError(f"Invalid Key type. Key should be {self.key_dtype}")
-        
+
+    def __getitem__(self,key): 
+        if isinstance(key,self.key_dtype): 
+            return self.map[key]
+        else: 
+            raise ValueError(f"Invalid Key type. Key should be {self.key_dtype}")
+
+    def __setitem__(self,key,value): 
+        self.add(key,value)
+
 student = Map(str,str)
-# student.add("Age","13")
+student.add("Age","13")
 # print(student)
 # student.remove("Name")
+student["Name"] = "Alex"
 print(student["Age"])
+print(student)
