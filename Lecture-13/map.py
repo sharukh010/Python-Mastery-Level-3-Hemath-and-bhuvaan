@@ -32,10 +32,25 @@ class Map:
     def __setitem__(self,key,value): 
         self.add(key,value)
 
+    def __iter__(self): 
+        for key in self.map: 
+            yield key 
+
+    def __contains__(self,key): 
+        if isinstance(key,self.key_dtype): 
+            return key in self.map
+        else: 
+            raise ValueError(f"Invalid Key type. Key should be {self.key_dtype}")
+
+    def __len__(self): 
+        return len(self.map)
+
 student = Map(str,str)
 student.add("Age","13")
 # print(student)
 # student.remove("Name")
 student["Name"] = "Alex"
-print(student["Age"])
-print(student)
+# print(student["Age"])
+# print("Age" in student)
+# for key in student: 
+#     print(student[key])
