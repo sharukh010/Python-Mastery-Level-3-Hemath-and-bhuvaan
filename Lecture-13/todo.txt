@@ -17,3 +17,12 @@ else it will throw an error saying key not found
 - do the following checks 
 1. check if it is matching with key data type 
 2. check if it is available in dictionary
+
+4. make the values accessible by using keys 
+ex: print(student["Age"])
+o/p: 
+13 
+
+5. make it possible to directly update the key value 
+ex: 
+student["Age"] = 17

@@ -24,6 +24,7 @@ class Map:
             raise ValueError(f"Invalid Key type. Key should be {self.key_dtype}")
         
 student = Map(str,str)
-student.add("Age","13")
-print(student)
-student.remove("Name")
+# student.add("Age","13")
+# print(student)
+# student.remove("Name")
+print(student["Age"])
