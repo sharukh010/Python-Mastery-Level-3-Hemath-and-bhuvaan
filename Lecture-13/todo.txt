@@ -7,6 +7,13 @@ ex:
 student.add("Age",18) -> fail because 18 is int 
 - use exception handling to raise errors 
 
-2. override the the class so that you can modify the key values 
-ex: 
-student["Name"] = "Hemanth"
+2. override __str__ method so that when you print map you can see the dictionary 
+print(student)
+o/p: 
+{"Name":"Bhuvan"}
+
+3. add a remove function which takes a key and deletes the key value from the map if it is available 
+else it will throw an error saying key not found 
+- do the following checks 
+1. check if it is matching with key data type 
+2. check if it is available in dictionary
