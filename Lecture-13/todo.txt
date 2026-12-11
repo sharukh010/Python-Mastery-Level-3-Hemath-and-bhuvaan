@@ -1,0 +1,12 @@
+1. define a function called add(key,value)
+it takes the key and values adds them to the dictionary 
+ex: 
+student.add("Name","Bhuvan")
+- you need to check if key,value match their data types 
+ex: 
+student.add("Age",18) -> fail because 18 is int 
+- use exception handling to raise errors 
+
+2. override the the class so that you can modify the key values 
+ex: 
+student["Name"] = "Hemanth"
