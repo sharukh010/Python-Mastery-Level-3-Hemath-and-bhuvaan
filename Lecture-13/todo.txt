@@ -26,3 +26,15 @@ o/p:
 5. make it possible to directly update the key value 
 ex: 
 student["Age"] = 17
+
+6. override + operator it should work as follow 
+ex: 
+list1 = Map(int,str)
+list1[1]  = "apple"
+list1[2] = "banana"
+print(list1) -> {1:"apple",2:"banana"}
+list2 = Map(int,str)
+list2[3] = "orange"
+list2[4] = "mango"
+print(list2) -> {3:"orange",4:"mango"}
+list1 + list2 -> {1:"apple",2:"banana",3:"orange",4:"mango"}
