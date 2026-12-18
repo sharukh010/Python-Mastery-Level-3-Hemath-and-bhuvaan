@@ -82,6 +82,9 @@ class ShoppingCart:
     def __len__(self):
         return len(self.products)
 
+    def __gt__(self,other): 
+        return self.total > other.total 
+
     def __str__(self): 
         result = f"""========== SHOPPING CART {self.id} =========\n"""
         for i in range(len(self.products)): 
