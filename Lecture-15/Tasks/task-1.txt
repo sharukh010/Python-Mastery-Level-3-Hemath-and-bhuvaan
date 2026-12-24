@@ -1,0 +1,21 @@
+Create a abstract class which has the following abstract methods 
+class name: Phone 
+abstract methods: 
+1. call(mobile_number): it will print "calling 123456...."
+2. flashlight() : it will change the value of a variable torch (True/False)
+- if it is true print "Torch ON" 
+- if it is false print "Torch OFF" 
+3. show_notifications(number): it will print "notification..." number of times 
+ex: show_notifications(5)
+o/p: 
+notification...
+notification...
+notification...
+notification...
+notification...
+
+concrete methods: 
+1. power_on() : print "Power on" 
+2. power_off() : print "Power off" 
+
+and create a concrete class named "MotoPhone" inherit the Phone abstract class and implement all the abstract methods 
