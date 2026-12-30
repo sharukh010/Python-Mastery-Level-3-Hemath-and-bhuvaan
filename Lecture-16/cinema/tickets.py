@@ -32,14 +32,56 @@ class Ticket(ABC):
         return code 
 
     @abstractmethod 
-    def calculate_price(): 
+    def calculate_price(self): 
         pass 
 
     @abstractmethod
-    def get_type():
+    def get_type(self):
         pass 
 
     def __str__(self): 
-        text = f"{self.get_code()} - {self.get_type()} - ${self.get_base_price()}"
+        text = f"{self.get_code()} - {self.get_type()} - ${self.calculate_price()}"
         return text 
 
+class RegularTicket(Ticket): 
+    def __init__(self,row,col):
+        super().__init__(row,col,10)
+
+    def calculate_price(self):
+        return self.base_price
+
+    def get_type(self):
+        return "Regular"
+
+
+class PremiumTicket(Ticket): 
+    def __init__(self,row,col): 
+        super().__init__(row,col,10)
+        self.lounge_fee = 5 
+
+    def calculate_price(self):
+        return self.base_price + self.lounge_fee
+
+    def get_type(self): 
+        return "Premium"
+
+
+class SnackBenifit: 
+    def __init__(self): 
+        self.snack_name = "Popcorn Combo"
+        self.snack_price = 8 
+
+    def serve_snack(self): 
+        print(f"Serving {self.snack_name}...")
+
+
+class VIPTicket(PremiumTicket,SnackBenifit): 
+    def __init__(self,row,col): 
+        PremiumTicket.__init__(self,row,col)
+        SnackBenifit.__init__(self)
+
+    def calculate_price(self):
+        return self.base_price + self.lounge_fee + self.snack_price
+
+    def get_type(self):
+        return "VIP"
