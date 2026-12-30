@@ -1,0 +1,2 @@
+class InvalidSeatError(Exception): 
+    pass 
