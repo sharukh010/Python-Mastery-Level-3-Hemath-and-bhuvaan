@@ -1,7 +1,10 @@
 from abc import ABC,abstractmethod
 
 class Ticket(ABC):
-
+    def __init__(self,row: int,col: int,base_price: float): 
+        self.__row = row 
+        self.__col = col 
+        self.__base_price = base_price
 
     @property
     def row(self)->int:
